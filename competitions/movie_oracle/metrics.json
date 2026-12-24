@@ -1,0 +1,81 @@
+{
+  "selected": "selected",
+  "seed": 317,
+  "genres": [
+    "биография",
+    "боевик",
+    "вестерн",
+    "военный",
+    "детектив",
+    "документальный",
+    "драма",
+    "история",
+    "комедия",
+    "криминал",
+    "мелодрама",
+    "музыка",
+    "мультфильм",
+    "мюзикл",
+    "приключения",
+    "семейный",
+    "спорт",
+    "триллер",
+    "ужасы",
+    "фантастика",
+    "фильм-нуар",
+    "фэнтези"
+  ],
+  "zip_sha256": "584df5cd0db181971c8c69c0d2c886d6ff0818fcc9d1e5d5992a5fe20ea919a0",
+  "config": {
+    "logistic": 0.6,
+    "boosting": 0.4,
+    "base": 0.4,
+    "ocr": 0.4,
+    "phrases": 0.2,
+    "inner_folds": 4,
+    "correlation_strength": 0.5,
+    "top_candidates": 8
+  },
+  "tune": {
+    "baseline": 0.8082269714059562,
+    "selected": 0.8254674977738201,
+    "movies": 1123,
+    "train": 3363,
+    "comparison": {
+      "change": 0.01724052636786386,
+      "improved": 145,
+      "unchanged": 899,
+      "worse": 79,
+      "bootstrap_95": [
+        0.009704892057833236,
+        0.024637009003660826
+      ]
+    }
+  },
+  "holdout": {
+    "baseline": 0.8068924539512775,
+    "selected": 0.8287037037037036,
+    "movies": 1122,
+    "train": 4486,
+    "comparison": {
+      "change": 0.021811249752426227,
+      "improved": 144,
+      "unchanged": 904,
+      "worse": 74,
+      "bootstrap_95": [
+        0.014161220043572986,
+        0.029585066349772232
+      ]
+    }
+  },
+  "changed_top3": 726,
+  "changed_first": 162,
+  "validation": {
+    "rows": 1870,
+    "unique_ids": 1870,
+    "genres_per_movie": 5,
+    "vocabulary": 22,
+    "sha256": "b86eecabe6dd07ac677c3b9e9304b294f629b09b4cf3645286b7e9118f41e4d8"
+  },
+  "holdout_selected_map3": 0.8287037037037036
+}
