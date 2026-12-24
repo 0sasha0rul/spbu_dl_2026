@@ -1,0 +1,12 @@
+data/
+.cache/
+.tmp/
+__pycache__/
+*.pyc
+*.pt
+submission*.csv
+oof*.csv
+data_split.csv
+*predictions.csv
+.ipynb_checkpoints/
+.DS_Store

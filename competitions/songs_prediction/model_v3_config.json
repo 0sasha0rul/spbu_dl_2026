@@ -1,0 +1,25 @@
+{
+  "kind": "density",
+  "widths": [
+    256,
+    128,
+    64
+  ],
+  "dropout": 0.4,
+  "batchnorm": true,
+  "activation": "SiLU",
+  "preprocessing": "rank_normal",
+  "sigma": 3,
+  "lr": 0.0005,
+  "weight_decay": 0.5,
+  "batch_size": 256,
+  "epochs": 22,
+  "temperature": 0.9,
+  "correction": false,
+  "model_seed": 42,
+  "loader_seed": 123,
+  "year_min": 1922,
+  "year_max": 2011,
+  "ensemble": false,
+  "external_data": false
+}

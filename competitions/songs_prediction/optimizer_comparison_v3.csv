@@ -1,0 +1,3 @@
+optimizer,mse
+torch.AdamW,79.54692840576172
+CustomAdamW,79.54637908935547
