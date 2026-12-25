@@ -10,6 +10,7 @@
 - [Сегментация](segmentation.ipynb).
 
 - [Transfer learning](cnn_transfer-students.ipynb).
+- [GPT-2 и русский BPE](llm.ipynb).
 
 В ноутбуках сохранены фактические результаты, графики и короткие выводы. Решения подготовлены по [шаблонам преподавателя](https://github.com/nuvard/spbu_dl_2026/tree/master/notebooks).
 
@@ -26,3 +27,5 @@
 Для сегментации нужен [Aeroscapes](https://github.com/ishann/aeroscapes) в `data/aeroscapes/`: `JPEGImages`, `SegmentationClass`, `ImageSets/trn.txt`, `ImageSets/val.txt`. Использованы все исходные 2621 train и 648 val изображений; из train выделена внутренняя validation.
 
 Для transfer learning нужен [Oxford-IIIT Pet](https://www.robots.ox.ac.uk/~vgg/data/pets/) в `data/oxford-iiit-pet/`, совместимый с `torchvision.datasets.OxfordIIITPet`. В локальном запуске исходные 3680 trainval и 3669 test изображений получены из [зеркала timm](https://huggingface.co/datasets/timm/oxford-iiit-pet). Каждый нейросетевой эксперимент обучался по 3 эпохи.
+
+Для GPT-2 нужен [корпус Достоевского](https://gitlab.com/z00logist/artificial-dostoevsky/-/raw/main/data/corpus.txt), сохранённый в `data/corpus.txt`. Веса GPT-2 автоматически загружаются из Hugging Face в `data/gpt2/`. Русский BPE обучается только на train; выполнен короткий прогон на 500 обновлений с длиной последовательности 256. Токенизатор и обученная модель сохраняются в `models/`.
