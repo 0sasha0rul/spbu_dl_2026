@@ -7,6 +7,8 @@
 - [Простая CNN](simple_cnn_model.ipynb).
 - [Transformer-энкодер](transformer_encoder.ipynb).
 
+- [Сегментация](segmentation.ipynb).
+
 В ноутбуках сохранены фактические результаты, графики и короткие выводы. Решения подготовлены по [шаблонам преподавателя](https://github.com/nuvard/spbu_dl_2026/tree/master/notebooks).
 
 Запускать ячейки из папки `notebooks`. Зависимости перечислены в `requirements.txt`; поддерживаются CPU, CUDA и Apple MPS.
@@ -18,3 +20,5 @@
 - `rureviews.csv` — файл [women-clothing-accessories.3-class.balanced.csv](https://raw.githubusercontent.com/sismetanin/rureviews/master/women-clothing-accessories.3-class.balanced.csv), сохранённый под этим именем.
 
 Данные и веса не включены в репозиторий. Каждый ноутбук содержит обучение; запуск всех ячеек повторяет расчёты.
+
+Для сегментации нужен [Aeroscapes](https://github.com/ishann/aeroscapes) в `data/aeroscapes/`: `JPEGImages`, `SegmentationClass`, `ImageSets/trn.txt`, `ImageSets/val.txt`. Использованы все исходные 2621 train и 648 val изображений; из train выделена внутренняя validation.
