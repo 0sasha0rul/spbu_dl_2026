@@ -9,6 +9,8 @@
 
 - [Сегментация](segmentation.ipynb).
 
+- [Transfer learning](cnn_transfer-students.ipynb).
+
 В ноутбуках сохранены фактические результаты, графики и короткие выводы. Решения подготовлены по [шаблонам преподавателя](https://github.com/nuvard/spbu_dl_2026/tree/master/notebooks).
 
 Запускать ячейки из папки `notebooks`. Зависимости перечислены в `requirements.txt`; поддерживаются CPU, CUDA и Apple MPS.
@@ -22,3 +24,5 @@
 Данные и веса не включены в репозиторий. Каждый ноутбук содержит обучение; запуск всех ячеек повторяет расчёты.
 
 Для сегментации нужен [Aeroscapes](https://github.com/ishann/aeroscapes) в `data/aeroscapes/`: `JPEGImages`, `SegmentationClass`, `ImageSets/trn.txt`, `ImageSets/val.txt`. Использованы все исходные 2621 train и 648 val изображений; из train выделена внутренняя validation.
+
+Для transfer learning нужен [Oxford-IIIT Pet](https://www.robots.ox.ac.uk/~vgg/data/pets/) в `data/oxford-iiit-pet/`, совместимый с `torchvision.datasets.OxfordIIITPet`. В локальном запуске исходные 3680 trainval и 3669 test изображений получены из [зеркала timm](https://huggingface.co/datasets/timm/oxford-iiit-pet). Каждый нейросетевой эксперимент обучался по 3 эпохи.
